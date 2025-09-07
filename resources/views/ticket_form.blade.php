@@ -14,6 +14,7 @@
         <input type="text" id="descripcion" name="descripcion" required><br><br>
         <label for="categoria">Categoría:</label>
         <select id="categoria" name="categoria">
+            <option value=""></option>
             <option value="1">Base de datos</option>
             <option value="2">Backend</option>
             <option value="3">Frontend</option>
